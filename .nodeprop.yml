@@ -1,20 +1,20 @@
-id: ab21d9cd4f94959d4f2a6963c81ea8eaa3e6a1dd4caf465c90b6479b2dcf4225
+id: 79ba7fe417c65f4c29eec4888cfb1d2adb80097f67978c4eacb530c3d5d2758b
 name: Cdaprod/local-docker-rtmp-server
 address: https://github.com/Cdaprod/local-docker-rtmp-server
 capabilities:
-- pipeline
 - docker-compose
+- pipeline
 status: active
 metadata:
   description: Auto-generated configuration for 'Cdaprod/local-docker-rtmp-server'
     in Cdaprod domain.
   owner: Cdaprod
-  last_updated: '2026-12-19T06:02:34Z'
+  last_updated: '2026-12-20T06:02:53Z'
   github:
     stars: 0
     forks: 0
     issues: 0
-    latest_commit: '2026-12-19T06:02:34Z'
+    latest_commit: '2026-12-20T06:02:52Z'
     license: No License
   custom_properties:
     deploy_environment: null
@@ -22,7 +22,7 @@ metadata:
     auto_scale: null
     service: null
     app: local-docker-rtmp-server
-    image: Cdaprod/local-docker-rtmp-server:d633c7e
+    image: Cdaprod/local-docker-rtmp-server:9786efc
     domain: local-docker-rtmp-server.cdaprod.dev
     network: Cdaprod-network
     networking:
